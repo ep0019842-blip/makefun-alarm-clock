@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The clock's excuse, and nothing around it. The gate wants one line, 1–100 characters.
+// The clock's excuse, and nothing around it. One line, 1-100 characters, spoken by the clock.
 const excuse =
-  "Sorry, I let you sleep. Even an alarm clock gets tired of being the bad guy every morning.";
+  "I rang at 7:00. You answered in the dream and told me to leave it at the door, so I did.";
 
 if (
   excuse.length < 1 ||
